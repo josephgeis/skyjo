@@ -1,9 +1,15 @@
 package main
 
 import (
+	"fmt"
 	"skyjo/skyjo"
 )
 
 func main() {
-	skyjo.NewGame()
+	game := skyjo.NewGame()
+
+	p1 := game.AddPlayer()
+	p2 := game.AddPlayer()
+
+	fmt.Println(p1, p2)
 }

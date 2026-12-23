@@ -13,11 +13,12 @@ func NewGame() *Game {
 	return game
 }
 
-func (game *Game) AddPlayer() {
-	player := new(Player)
+func (game *Game) AddPlayer() (player *Player) {
+	player = new(Player)
 	for i := range 4 {
 		for j := range 3 {
 			player.obscuredBoard[i][j] = game.deck.Pop()
 		}
 	}
+	return
 }
